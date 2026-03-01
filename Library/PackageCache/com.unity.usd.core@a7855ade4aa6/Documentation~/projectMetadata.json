@@ -1,5 +1,0 @@
-{
-    "includeAssembliesInSrc":[
-        "**/Runtime/Plugins/USD.NET.dll"
-    ]
-}
