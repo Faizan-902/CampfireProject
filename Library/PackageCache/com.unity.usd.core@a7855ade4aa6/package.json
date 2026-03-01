@@ -1,0 +1,31 @@
+{
+  "name": "com.unity.usd.core",
+  "displayName": "USD Core",
+  "version": "1.0.0-pre.1",
+  "unity": "2023.1",
+  "description": "USD Version: v23.02.\n\nThis package provides the core USD libraries and C# bindings. It does not provide any of the optional plugins or imaging features from the full USD distribution.\n\nFor importing USD assets, see com.unity.importer.usd. For exporting USD assets, see com.unity.exporter.usd.",
+  "unityRelease": "0b4",
+  "relatedPackages": {
+    "com.unity.usd.core.tests": "1.0.0-pre.1"
+  },
+  "_upm": {
+    "changelog": "### Changed\n - Updated unityRelease.\n - Final round of documentation fixes."
+  },
+  "upmCi": {
+    "footprint": "423ab9401cbc6333eda72831b337070b2c579b74"
+  },
+  "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.usd.core@1.0/manual/index.html",
+  "repository": {
+    "url": "https://github.cds.internal.unity3d.com/unity/com.unity.usd.core.git",
+    "type": "git",
+    "revision": "6164701dd30aeaae9b73945bb88e4043b32834e0"
+  },
+  "samples": [
+    {
+      "displayName": "HelloUsd",
+      "description": "A sample showing how to write custom data to USDs.",
+      "path": "Samples~/HelloUsd"
+    }
+  ],
+  "_fingerprint": "a7855ade4aa6fc64fbb61e99dd9638f77a22ed93"
+}

@@ -1,0 +1,370 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.10f1 (e35f0c77bd8e) revision 14901004'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-amram" at "2026-03-01T07:38:53.3957101Z"
+OS: 'Windows 11  (10.0.26200) CoreSingleLanguage' Language: 'en' Physical Memory: 16003 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-03-01T07:38:53Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.10f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker1
+-projectPath
+C:/Users/amram/Campfire-N1
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+51306
+-licensingIpc
+LicenseClient-amram
+-job-worker-count
+9
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/amram/Campfire-N1
+C:/Users/amram/Campfire-N1
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [1988]  Target information:
+
+Player connection [1988]  * "[IP] 10.104.30.106 [Port] 0 [Flags] 2 [Guid] 2815176273 [EditorId] 2815176273 [Version] 1048832 [Id] WindowsEditor(7,ASUSROGSTRIXG16) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [1988] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [1988] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 9
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 30.19 ms, found 30 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.10f1 (e35f0c77bd8e)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/amram/Campfire-N1/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4050 Laptop GPU (ID=0x28e1)
+    Vendor:   NVIDIA
+    VRAM:     5921 MB
+    Driver:   32.0.15.8142
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56892
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001465 seconds.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              475b69d947ee4280a387169985752815
+  Correlation Id:          6f7f503c2885964ffcd96de621c092c7
+  External correlation Id: 6086582298844809831
+  Machine Id:              kKbAuKZa0DNMnuXPnpzhzoAGAkM=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-amram" (connect: 0.00s, validation: 0.00s, handshake: 0.82s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-amram-notifications" at "2026-03-01T07:38:54.2153036Z"
+[Licensing::Module] Licensing Background thread has ended after 0.82s
+- Loaded All Assemblies, in  0.322 seconds
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.311 seconds
+Domain Reload Profiling: 631ms
+	BeginReloadAssembly (104ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (40ms)
+	LoadAllAssembliesAndSetupDomain (134ms)
+		LoadAssemblies (101ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (132ms)
+			TypeCache.Refresh (131ms)
+				TypeCache.ScanAssembly (120ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (311ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (285ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (36ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (67ms)
+			ProcessInitializeOnLoadAttributes (125ms)
+			ProcessInitializeOnLoadMethodAttributes (54ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469886130710-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.616 seconds
+Refreshing native plugins compatible for Editor in 13.02 ms, found 30 plugins.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 11.95 ms, found 30 plugins.
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Assertion failed on expression: '!AssetDatabase::IsAssetImportWorkerProcess()'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.Importer.NodeDeclaration.Validation.NodeRegistration:RegisterAllNodesDependencies () (at ./Library/PackageCache/com.unity.importer.usd@f3f514c948b8/Unity.Importer.Editor/Validations/CompileTime/Nodes/NodeRegistration.cs:28)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes ()
+
+[./Library/PackageCache/com.unity.importer.usd@f3f514c948b8/Unity.Importer.Editor/Validations/CompileTime/Nodes/NodeRegistration.cs line 28]
+
+Asset Pipeline Refresh (id=d5a9a7a7e91643d46b440f7a4112c213): Total: 0.001 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.590 seconds
+Domain Reload Profiling: 1202ms
+	BeginReloadAssembly (141ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (30ms)
+	LoadAllAssembliesAndSetupDomain (404ms)
+		LoadAssemblies (281ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (198ms)
+			TypeCache.Refresh (141ms)
+				TypeCache.ScanAssembly (129ms)
+			BuildScriptInfoCaches (46ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (590ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (446ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (1ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (109ms)
+			ProcessInitializeOnLoadAttributes (272ms)
+			ProcessInitializeOnLoadMethodAttributes (55ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 27.49 ms, found 30 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6563 unused Assets / (5.6 MB). Loaded Objects now: 7266.
+Memory consumption went from 169.3 MB to 163.8 MB.
+Total: 11.504200 ms (FindLiveObjects: 1.202400 ms CreateObjectMapping: 0.439200 ms MarkObjects: 6.866500 ms  DeleteObjects: 2.994600 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 57662.798141 seconds.
+  path: Assets/SharkMovementScript.cs
+  artifactKey: Guid(e3a0375c52943b74580e1b7bf01b76a9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/SharkMovementScript.cs using Guid(e3a0375c52943b74580e1b7bf01b76a9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bb38e9b037088d3f36d5665417fbcbac') in 0.1073777 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Scenes/SampleScene.unity
+  artifactKey: Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/SampleScene.unity using Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f73ef0ae9e415bd1dbf448ce82f19f16') in 0.0167433 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 13.92 ms, found 30 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6442 unused Assets / (3.6 MB). Loaded Objects now: 7271.
+Memory consumption went from 167.3 MB to 163.7 MB.
+Total: 8.208100 ms (FindLiveObjects: 0.409500 ms CreateObjectMapping: 0.275500 ms MarkObjects: 6.047100 ms  DeleteObjects: 1.474700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 36.888167 seconds.
+  path: Assets/House 1.fbx
+  artifactKey: Guid(41a8954fe37469f4c94fe816c2e2245c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/House 1.fbx using Guid(41a8954fe37469f4c94fe816c2e2245c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ccc8d99d81a8172797929c5f71dde954') in 0.475273 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/ニホンマムシ__CT_scan__Japanese_Pit_Viper.usdz
+  artifactKey: Guid(facf3f426ae0f744e8eb52e9c44246bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ニホンマムシ__CT_scan__Japanese_Pit_Viper.usdz using Guid(facf3f426ae0f744e8eb52e9c44246bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4a8311e08729150da844b9350896ebf8') in 0.1380627 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 189
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/マッコウクジラSperm_whale.usdz
+  artifactKey: Guid(2e8f9ab61a45627429b7291b795659db) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/マッコウクジラSperm_whale.usdz using Guid(2e8f9ab61a45627429b7291b795659db) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '144cba7787a7162117531f11e926194f') in 0.1309736 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 156
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/PlayerMovement.cs
+  artifactKey: Guid(131bef0e3a3aedf4ba970e37aff8a3e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/PlayerMovement.cs using Guid(131bef0e3a3aedf4ba970e37aff8a3e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '54ee43e52239b1764e84d3c67e7bd0b7') in 0.0079514 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/UWYMVMamm6589_Redunca_fulvorufula_Crania.usdz
+  artifactKey: Guid(cefb48cfbb983704f97a6db6b8c8305e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/UWYMVMamm6589_Redunca_fulvorufula_Crania.usdz using Guid(cefb48cfbb983704f97a6db6b8c8305e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)The type Unity.Importer.USD Unity.Importer.USD.UsdStageOpenNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.ExtractUsdStageMetadataNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.GetTfTypeByNameNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.FilterStageByTfTypeNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.ReadXFormNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.CreateXFormNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.ReadSkeletonRootNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.ConvertSkeletonRigToXFormableNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.IDictionaryAggregatorNode`1 is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.FilterMeshTypeNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.ReadMeshMaterialDescriptionNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.CreateMaterialFromMeshColorNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.ReadVisibilityNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.ReadReferencesNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.ReadMeshNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.DuplicateVerticesRemovalNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.WriteMeshNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.ComputeNormalsAndTangentsNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.AddMeshFilterToGameObjectsNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.ReadSkinnedMeshNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.AddSkinnedMeshRendererToGameObjectsNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD.Editor UnityEditor.Importer.USD.CreateTextureGenerationSettingsNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD.Editor UnityEditor.Importer.USD.CreateTextureNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.ReadMaterialNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.CreateMaterialNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.MapTextureToMaterialNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.ReadCameraNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.CreateCameraNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.ReadDistantLightNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.CreateDistantLightNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.ReadSphereLightNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.CreateSphereLightNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.ReadRectLightNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.CreateRectLightNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.ReadDiskLightNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.CreateDiskLightNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.IDictionaryAggregatorNode`1 is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.MapMaterialToMeshNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.FilterMissingHierarchyNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.CreateEmptyObjectsNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.BuildHierarchyNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.DisposeUsdImporterNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD.Editor UnityEditor.Importer.USD.ReadXFormAnimationNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD.Editor UnityEditor.Importer.USD.CreateAnimationClipNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.IDictionaryAggregatorNode`1 is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD.Editor UnityEditor.Importer.USD.TrimTransformPathNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD Unity.Importer.USD.FilterStageByAppliedSchemaNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD.Editor UnityEditor.Importer.USD.ResolveSkelBindingsNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD.Editor UnityEditor.Importer.USD.ReadJointXformAnimationNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD.Editor UnityEditor.Importer.USD.ReadBlendShapeWeightAnimationNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+The type Unity.Importer.USD.Editor UnityEditor.Importer.USD.ReadCameraAnimationNode is being serialized by [SerializeReference], but is missing the [Serializable] attribute. To suppress this warning add [Serializable] or use [MakeSerializable].
+ -> (artifact id: '67d8a3af5b9563e91cc62dda64a8d034') in 0.2353107 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 82
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/CameraFollow.cs
+  artifactKey: Guid(d7005471cd1c7c34d966fc8ae5331e66) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/CameraFollow.cs using Guid(d7005471cd1c7c34d966fc8ae5331e66) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1110ead40772ce3ab3592c9cbfa4549a') in 0.007768 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/PlayerMovementScript1.cs
+  artifactKey: Guid(aff83ae20429c174b876af1fc1a89dee) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/PlayerMovementScript1.cs using Guid(aff83ae20429c174b876af1fc1a89dee) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '55517bdce04a7124cd6c43868a032818') in 0.0100182 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/ニホンマムシ__CT_scan__Japanese_Pit_Viper.usdz
+  artifactKey: Guid(facf3f426ae0f744e8eb52e9c44246bf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/ニホンマムシ__CT_scan__Japanese_Pit_Viper.usdz using Guid(facf3f426ae0f744e8eb52e9c44246bf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '209b3d4f0f7362e9fed79eafff01ebc8') in 0.057502 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 190
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
