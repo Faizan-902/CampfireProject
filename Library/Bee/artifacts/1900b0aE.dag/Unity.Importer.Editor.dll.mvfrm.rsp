@@ -1,4 +1,5 @@
 Library\Bee\artifacts\mvdfrm\Unity.Importer.ref.dll_8962A160A358FA90.mvfrm
+Library\Bee\artifacts\mvdfrm\Unity.Services.Core.Analytics.ref.dll_EDA1682A714EA6BF.mvfrm
 Library\Bee\artifacts\mvdfrm\UnityEditor.TestRunner.ref.dll_193EC4CE382CBFB3.mvfrm
 Library\Bee\artifacts\mvdfrm\UnityEditor.UI.ref.dll_4C98D3F7040CD4F5.mvfrm
 Library\Bee\artifacts\mvdfrm\UnityEngine.TestRunner.ref.dll_E55D0F7C63F01D9E.mvfrm
@@ -141,6 +142,7 @@ Library\Bee\artifacts\mvdfrm\UnityEngine.VirtualTexturingModule.dll_D0F004A718D0
 Library\Bee\artifacts\mvdfrm\UnityEngine.VRModule.dll_10C5A629B52AFAF8.mvfrm
 Library\Bee\artifacts\mvdfrm\UnityEngine.WindModule.dll_A076DA0E06FEBB14.mvfrm
 Library\Bee\artifacts\mvdfrm\UnityEngine.XRModule.dll_4384692E3E654856.mvfrm
+Library\Bee\artifacts\mvdfrm\UnityEditor.WebGL.Extensions.dll_660FDF1258B74530.mvfrm
 Library\Bee\artifacts\mvdfrm\UnityEditor.WindowsStandalone.Extensions.dll_E7CC9294864B3820.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.Plastic.Antlr3.Runtime.dll_519CF043DDF32826.mvfrm
 Library\Bee\artifacts\mvdfrm\Unity.Plastic.Newtonsoft.Json.dll_65BCD2737EAC87AF.mvfrm
